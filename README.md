@@ -38,6 +38,7 @@ I bring together **mechanical design**, **industrial automation** and **applied 
 </td>
 <td width="50%" valign="top">
 <h3>🛠️ EYETOMATION</h3>
+<img src="./eyetomation-logo.png" alt="EYETOMATION — Automate your dreams" width="140" align="right" />
 <img src="https://img.shields.io/badge/ENGINEERING-LEARNING-E2A335?style=flat-square" alt="Engineering learning initiative" />
 <p>Academic initiative developing hands-on AI-integrated PLC, automation and mechatronics experiments and institutional pilots.</p>
 <code>Industrial AI</code> <code>Mechatronics</code>

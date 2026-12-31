@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile-banner.svg" width="100%" alt="Shameem Nesaragi | Mechanical Design × Industrial Intelligence" />
+  <img src="./profile-banner.svg?v=3" width="100%" alt="Shameem Nesaragi | Mechanical Design × Industrial Intelligence" />
 
   <a href="https://github.com/shameemnesaragi?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work"/></a>
   <img src="https://img.shields.io/badge/M.Tech%20Applied%20AI-VNIT%20Nagpur-1E3A5F?style=for-the-badge" alt="M.Tech Applied AI at VNIT Nagpur"/>
@@ -47,7 +47,7 @@ I bring together **mechanical design**, **industrial automation** and **applied 
 
 ## Research & recognition
 
-<img src="./engineering-portfolio.svg" width="100%" alt="Reported research evaluation: 500 images, 94% classification accuracy, 92% correct-bin sorting, approximately 180 ms inference" />
+<img src="./engineering-portfolio.svg?v=3" width="100%" alt="Reported research evaluation: 500 images, 94% classification accuracy, 92% correct-bin sorting, approximately 180 ms inference" />
 
 **AI-based colour sorting mechatronics station** — M.Tech Applied AI research, VNIT Nagpur. Reported results from 500 images (400 training, 100 testing) and a 100-object physical evaluation. Defect detection is experimental and not part of the validated results.
 
@@ -78,12 +78,6 @@ I bring together **mechanical design**, **industrial automation** and **applied 
 - B.E. Mechanical Engineering · Post Diploma CAD-CAM-CAE · Diploma Tool & Die Making
 
 </details>
-
-## GitHub activity
-
-<div align="center">
-  <a href="https://github.com/shameemnesaragi?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shameemnesaragi&layout=compact&theme=transparent&hide_border=true&title_color=14B8A6" alt="Public repository languages" /></a>
-</div>
 
 <div align="center">
 <b>Mechanical engineering × industrial intelligence × lifelong learning.</b>

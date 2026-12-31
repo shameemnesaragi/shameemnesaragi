@@ -48,6 +48,23 @@ I bring together **mechanical design**, **industrial automation** and **applied 
 </tr>
 </table>
 
+## Engineering Innovation Portfolio
+
+<img src="https://img.shields.io/badge/6%20PROJECTS-SOFTWARE%20PROOFS%20OF%20CONCEPT-0F766E?style=for-the-badge" alt="Six software proof-of-concept projects" />
+
+Six engineering software proofs of concept covering design, automation, sensing and energy engineering. Demonstrations have been prepared; production deployment and external validation are not claimed.
+
+| Project | Focus | Validation pending |
+| :--- | :--- | :--- |
+| 📐 **AI-Powered NX Drawing Review Assistant** | AI-assisted engineering drawing review | Live CAD validation |
+| ⚙️ **AI-Driven Engineering Workflow Automation** | Engineering process automation | Authorised workflow integration |
+| 💧 **AquaGuard AI** | Predictive water safety and monitoring | Live sensor and PLC validation |
+| 🤖 **AI-Enabled Multi-Attribute Intelligent Sorting** | Machine vision and intelligent sorting | Physical system validation |
+| 🔋 **AI Battery Cooling Optimization** | Thermal design optimization | Simulation and benchmark validation |
+| ⚡ **AI-Powered Telecom Energy Eyetomation** | Energy optimization for telecom infrastructure | Real-world validation |
+
+*Software demonstrations only. Project implementation files, submissions and customer information remain private.*
+
 ## Research & recognition
 
 <img src="./engineering-portfolio.svg?v=3" width="100%" alt="Reported research evaluation: 500 images, 94% classification accuracy, 92% correct-bin sorting, approximately 180 ms inference" />

@@ -26,6 +26,7 @@ I bring together **mechanical design**, **industrial automation** and **applied 
 <h3>💧 AquaEye / AquaGuard</h3>
 <img src="https://img.shields.io/badge/INDUSTRIAL%20AI-PROTOTYPE-2563EB?style=flat-square" alt="Industrial AI prototype" />
 <p>Water quality monitoring and safety control integrating sensors, Siemens PLC, Raspberry Pi and AI-agent interaction.</p>
+<p><strong>Software demonstration:</strong> proof of concept; live sensor and PLC validation remains pending for the new software version.</p>
 <a href="https://github.com/shameemnesaragi/aquaeye-hackathon"><img src="https://img.shields.io/badge/View%20repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View AquaEye repository" /></a>
 </td>
 </tr>
@@ -34,6 +35,7 @@ I bring together **mechanical design**, **industrial automation** and **applied 
 <h3>🔬 Smart Sorting Mechatronics</h3>
 <img src="https://img.shields.io/badge/M.TECH-RESEARCH-8B5CF6?style=flat-square" alt="M.Tech research" />
 <p>Physical sorting station integrating machine vision, colour and material sensing, and deterministic PLC actuation.</p>
+<p><strong>Software demonstration:</strong> separate proof of concept; physical validation of this new version remains pending.</p>
 <code>OpenCV</code> <code>YOLO</code> <code>S7-1200</code>
 </td>
 <td width="50%" valign="top">

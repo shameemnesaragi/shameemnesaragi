@@ -56,14 +56,14 @@ Six engineering software proofs of concept covering design, automation, sensing 
 
 | Project | Focus | Validation pending |
 | :--- | :--- | :--- |
-| 📐 **AI-Powered NX Drawing Review Assistant** | AI-assisted engineering drawing review | Live CAD validation |
-| ⚙️ **AI-Driven Engineering Workflow Automation** | Engineering process automation | Authorised workflow integration |
-| 💧 **AquaGuard AI** | Predictive water safety and monitoring | Live sensor and PLC validation |
-| 🤖 **AI-Enabled Multi-Attribute Intelligent Sorting** | Machine vision and intelligent sorting | Physical system validation |
-| 🔋 **AI Battery Cooling Optimization** | Thermal design optimization | Simulation and benchmark validation |
-| ⚡ **AI-Powered Telecom Energy Eyetomation** | Energy optimization for telecom infrastructure | Real-world validation |
+| 📐 **[AI-Powered NX Drawing Review Assistant](https://github.com/shameemnesaragi/nx-drawing-review-assistant)** | AI-assisted engineering drawing review | Live CAD validation |
+| ⚙️ **[AI-Driven Engineering Workflow Automation](https://github.com/shameemnesaragi/engineering-workflow-automation)** | Engineering process automation | Authorised workflow integration |
+| 💧 **[AquaGuard AI](https://github.com/shameemnesaragi/aquaeye-hackathon#related-portfolio-concept-aquaguard-ai)** | Predictive water safety and monitoring | Live sensor and PLC validation |
+| 🤖 **[AI-Enabled Multi-Attribute Intelligent Sorting](https://github.com/shameemnesaragi/agentic-sorting-station#related-portfolio-concept-ai-enabled-multi-attribute-intelligent-sorting)** | Machine vision and intelligent sorting | Physical system validation |
+| 🔋 **[AI Battery Cooling Optimization](https://github.com/shameemnesaragi/ai-battery-cooling-optimization)** | Thermal design optimization | Simulation and benchmark validation |
+| ⚡ **[AI-Powered Telecom Energy Eyetomation](https://github.com/shameemnesaragi/telecom-energy-optimization)** | Energy optimization for telecom infrastructure | Real-world validation |
 
-*Software demonstrations only. Project implementation files, submissions and customer information remain private.*
+*The new software demonstrations are described through public-safe showcases. AquaGuard and intelligent sorting link to related existing prototypes, not releases of the newer implementations. Internal project implementation files, submissions and customer information remain private.*
 
 ## Research & recognition
 
